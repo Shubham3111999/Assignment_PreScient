@@ -1,0 +1,43 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.app-container {
+  width: 100%;
+}
+
+.app-container h1 {
+  text-align: center;
+  color: #fff;
+  margin-bottom: 40px;
+  font-size: 32px;
+}
+
+.components-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+}
+
+.component-section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  #root {
+    padding: 1rem;
+  }
+
+  .app-container h1 {
+    font-size: 24px;
+  }
+
+  .components-wrapper {
+    gap: 20px;
+  }
+}

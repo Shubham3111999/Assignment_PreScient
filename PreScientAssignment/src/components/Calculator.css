@@ -1,0 +1,81 @@
+.calculator {
+  border: 2px solid #333;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  margin: 20px 0;
+  max-width: 400px;
+}
+
+.calculator h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+  background-color: #fff;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+.calculator-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.input-group label {
+  font-weight: bold;
+  font-size: 14px;
+  color: #333;
+}
+
+.input-group input,
+.result-group input {
+  padding: 8px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.input-group input:focus,
+.result-group input:focus {
+  outline: none;
+  border-color: #4CAF50;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.3);
+}
+
+.add-btn {
+  display: block;
+  margin: 15px auto;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.add-btn:hover {
+  background-color: #45a049;
+}
+
+.result-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.result-group label {
+  font-weight: bold;
+  font-size: 14px;
+  color: #333;
+}

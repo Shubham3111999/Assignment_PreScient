@@ -1,0 +1,51 @@
+.name-form {
+  border: 2px solid #333;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  margin: 20px 0;
+  max-width: 400px;
+}
+
+.name-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+  background-color: #fff;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  font-weight: bold;
+  font-size: 14px;
+  color: #333;
+}
+
+.name-input {
+  padding: 10px 12px;
+  font-size: 14px;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  transition: background-color 0.3s, border-color 0.3s;
+}
+
+.name-input:focus {
+  outline: none;
+  background-color: #da70d6;
+  border-color: #da70d6;
+  color: white;
+}
+
+.name-input:blur {
+  background-color: white;
+  border-color: #ccc;
+  color: black;
+}
